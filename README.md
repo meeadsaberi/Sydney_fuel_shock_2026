@@ -1,6 +1,7 @@
 # Sydney fuel price shock (early 2026): traffic and public transport response
 
-Code and data for the paper *"Observational evidence of a limited driving reduction with no detectable public transport increase during a Sydney fuel price shock"* (Blache & Saberi, rCITI, UNSW Sydney).
+Code and data for the paper 
+*"Blache, H., & Saberi, M. (2026). Observational evidence of a limited driving reduction with no detectable public transport increase during a Sydney fuel price shock. npj Sustainable Mobility and Transport, 3, Article 68."*
 
 The analysis examines how road traffic and public transport patronage in New
 South Wales responded to the early-2026 fuel price shock (Sydney petrol rose
