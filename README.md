@@ -84,8 +84,9 @@ M7 fuel-price dose-response (elasticities). M3, M4, M7 use Newey–West HAC
 standard errors (lag 7).
 
 ## Citation
-If you use this code, please cite the paper (citation to be added on
-publication).
+If you use this code, please cite the paper
+
+Blache, H., & Saberi, M. (2026). Observational evidence of a limited driving reduction with no detectable public transport increase during a Sydney fuel price shock. npj Sustainable Mobility and Transport, 3, Article 68.
 
 ## License
 MIT — see `LICENSE`.
