@@ -1,15 +1,15 @@
 # Sydney fuel price shock (early 2026): traffic and public transport response
 
 Code and data for the paper 
-*"Blache, H., & Saberi, M. (2026). Observational evidence of a limited driving reduction with no detectable public transport increase during a Sydney fuel price shock. npj Sustainable Mobility and Transport, 3, Article 68."*
+**"Blache, H., & Saberi, M. (2026). Observational evidence of a limited driving reduction with no detectable public transport increase during a Sydney fuel price shock. npj Sustainable Mobility and Transport, 3, Article 68."**
 
 The analysis examines how road traffic and public transport patronage in New
 South Wales responded to the early-2026 fuel price shock (Sydney petrol rose
 from ~152 to ~249 c/L, peaking 26 March 2026), on a weekday-aligned
-2025-vs-2026 sample (9 February – 31 March) restricted to **light vehicles**.
+2025-vs-2026 sample (9 February – 31 March) restricted to light vehicles.
 
-Primary inference uses a single specification, the **level-baseline
-counterfactual (M5)**: each 2026 weekday is compared with the matched 2025
+Primary inference uses a single specification, the level-baseline
+counterfactual (M5): each 2026 weekday is compared with the matched 2025
 weekday, and the mean pre-shock ratio defines a no-shock counterfactual. This
 is a difference in differences in ratio form, with the matched 2025 series as
 the comparison group. Six further specifications (M1–M4, M6, M7) are reported
